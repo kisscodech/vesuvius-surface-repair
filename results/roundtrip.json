@@ -1,0 +1,20 @@
+[
+  {
+    "source_vertices": 60660,
+    "trial_vertices": 60695,
+    "new_vertices": 35,
+    "unchanged_source": true,
+    "known_f32_error": 0,
+    "converter_sha256": "520f64fe7d363de6e428ee25272e357941937f59787b0f3d5fa37d66126c8fd3",
+    "group": "PHerc0009B"
+  },
+  {
+    "source_vertices": 236222,
+    "trial_vertices": 236376,
+    "new_vertices": 154,
+    "unchanged_source": true,
+    "known_f32_error": 0,
+    "converter_sha256": "520f64fe7d363de6e428ee25272e357941937f59787b0f3d5fa37d66126c8fd3",
+    "group": "PHerc0814"
+  }
+]

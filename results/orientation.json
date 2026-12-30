@@ -1,0 +1,69 @@
+{
+  "PHerc0343": {
+    "slices": 21,
+    "Published mesh": {
+      "n": 2466,
+      "degrees": 5.4107047596838544,
+      "conflict_pct": 2.6358475263584755
+    },
+    "Villa": {
+      "n": 2646,
+      "degrees": 10.792079354244931,
+      "conflict_pct": 7.558578987150416
+    },
+    "Collar": {
+      "n": 2448,
+      "degrees": 5.551694963869957,
+      "conflict_pct": 3.063725490196078
+    }
+  },
+  "PHerc0211": {
+    "slices": 18,
+    "Published mesh": {
+      "n": 2238,
+      "degrees": 5.074748962635857,
+      "conflict_pct": 0.6255585344057194
+    },
+    "Villa": {
+      "n": 2370,
+      "degrees": 5.0659849470871485,
+      "conflict_pct": 0.8016877637130801
+    },
+    "Collar": {
+      "n": 2381,
+      "degrees": 5.122153907879843,
+      "conflict_pct": 0.7559848803023939
+    }
+  },
+  "PHerc0841": {
+    "slices": 12,
+    "Published mesh": {
+      "n": 1757,
+      "degrees": 4.007843646057515,
+      "conflict_pct": 0.0
+    },
+    "Villa": {
+      "n": 1767,
+      "degrees": 5.849802276454366,
+      "conflict_pct": 0.0
+    },
+    "Collar": {
+      "n": 1759,
+      "degrees": 4.303030897494242,
+      "conflict_pct": 0.0
+    }
+  },
+  "PHerc1447": {
+    "slices": 19,
+    "Villa": {
+      "n": 2979,
+      "degrees": 27.71259052605263,
+      "conflict_pct": 41.15474991607922
+    },
+    "Collar": {
+      "n": 2973,
+      "degrees": 27.92795718044558,
+      "conflict_pct": 41.91052808610831
+    }
+  }
+}

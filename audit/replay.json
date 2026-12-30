@@ -1,0 +1,23 @@
+{
+  "test": {
+    "masks": 216,
+    "nodes": 33048,
+    "max_abs_difference_um": 1.7763568394002505e-15,
+    "hidden_finite_sentinel_equal": true,
+    "geometry_flags_equal": true
+  },
+  "native": {
+    "masks": 98,
+    "nodes": 14338,
+    "max_abs_difference_um": 4.263256414560601e-14,
+    "hidden_finite_sentinel_equal": true,
+    "geometry_flags_equal": true
+  },
+  "shapes": {
+    "masks": 50,
+    "nodes": 970,
+    "max_abs_difference_um": 1.7763568394002505e-15,
+    "hidden_finite_sentinel_equal": true,
+    "geometry_flags_equal": true
+  }
+}

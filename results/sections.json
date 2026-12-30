@@ -1,0 +1,48 @@
+[
+  {
+    "group": "PHerc0343",
+    "tag": "masked 20261007213123-00",
+    "center_xyz": [
+      4577,
+      4943,
+      10185
+    ],
+    "chunks": 16,
+    "villa_mean_absolute_ct_difference": 17.570724487304688,
+    "collar_mean_absolute_ct_difference": 6.858619213104248
+  },
+  {
+    "group": "PHerc0211",
+    "tag": "masked 20261028201525-00",
+    "center_xyz": [
+      3976,
+      4161,
+      8931
+    ],
+    "chunks": 10,
+    "villa_mean_absolute_ct_difference": 4.112735748291016,
+    "collar_mean_absolute_ct_difference": 4.640798568725586
+  },
+  {
+    "group": "PHerc0841",
+    "tag": "masked 20260221022814-00",
+    "center_xyz": [
+      2264,
+      2418,
+      15225
+    ],
+    "chunks": 11,
+    "villa_mean_absolute_ct_difference": 12.134757995605469,
+    "collar_mean_absolute_ct_difference": 4.648212432861328
+  },
+  {
+    "group": "PHerc1447",
+    "tag": "actual gap 7",
+    "center_xyz": [
+      4918,
+      3149,
+      21922
+    ],
+    "chunks": 20
+  }
+]

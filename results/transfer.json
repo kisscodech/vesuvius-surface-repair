@@ -1,0 +1,58 @@
+[
+  {
+    "group": "PHerc0009B",
+    "tag": "actual gap 15",
+    "center_xyz": [
+      3928,
+      4382,
+      5672
+    ],
+    "chunks": 14,
+    "id": "20250919064353",
+    "frame": "20250521125136",
+    "nodes": 35,
+    "slices": 21,
+    "stats": {
+      "Villa": {
+        "n": 2598,
+        "degrees": 11.14326058179785,
+        "conflict_pct": 2.3479599692070825
+      },
+      "Collar": {
+        "n": 2638,
+        "degrees": 8.638971332614702,
+        "conflict_pct": 1.8953752843062925
+      }
+    },
+    "Collar": "inspect",
+    "Villa": "inspect"
+  },
+  {
+    "group": "PHerc0814",
+    "tag": "actual gap 4",
+    "center_xyz": [
+      1916,
+      2732,
+      2269
+    ],
+    "chunks": 17,
+    "id": "20250925161630",
+    "frame": "20250804134230",
+    "nodes": 36,
+    "slices": 19,
+    "stats": {
+      "Villa": {
+        "n": 1780,
+        "degrees": 16.27705521964525,
+        "conflict_pct": 27.640449438202246
+      },
+      "Collar": {
+        "n": 1804,
+        "degrees": 13.261926459037898,
+        "conflict_pct": 21.286031042128602
+      }
+    },
+    "Collar": "hold, direction conflict",
+    "Villa": "hold, direction conflict"
+  }
+]

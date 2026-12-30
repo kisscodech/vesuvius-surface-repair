@@ -1,0 +1,342 @@
+{
+  "new-strict": {
+    "cases": 10,
+    "with_ct": 10,
+    "inspect": 8,
+    "nodes": 834,
+    "proposed_nodes": 762,
+    "all": {
+      "cli": {
+        "median": 26.43887883371726,
+        "ct_closer": 9,
+        "ties": 0,
+        "median_paired_gain": 16.75755822338932
+      },
+      "harmonic": {
+        "median": 41.017925773862075,
+        "ct_closer": 10,
+        "ties": 0,
+        "median_paired_gain": 27.574323994286246
+      },
+      "biharmonic": {
+        "median": 19.692789717636693,
+        "ct_closer": 9,
+        "ties": 0,
+        "median_paired_gain": 2.114021137804399
+      },
+      "triharmonic": {
+        "median": 15.096776028722715,
+        "ct_closer": 5,
+        "ties": 3,
+        "median_paired_gain": 0.9700454456214258
+      },
+      "collar": {
+        "median": 16.180113742965588,
+        "ct_closer": 5,
+        "ties": 4,
+        "median_paired_gain": 1.0125109221566762
+      },
+      "ct": {
+        "median": 12.601111474742655,
+        "ct_closer": 0,
+        "ties": 10,
+        "median_paired_gain": 0.0
+      },
+      "opposite_diagonal_wins_vs_cli": 9
+    },
+    "screened": {
+      "cli": {
+        "median": 32.50395060018364,
+        "ct_closer": 8,
+        "ties": 0,
+        "median_paired_gain": 20.417393090914363
+      },
+      "harmonic": {
+        "median": 48.84444370260698,
+        "ct_closer": 8,
+        "ties": 0,
+        "median_paired_gain": 36.81353698959916
+      },
+      "biharmonic": {
+        "median": 23.022812007172355,
+        "ct_closer": 7,
+        "ties": 0,
+        "median_paired_gain": 8.155152679241613
+      },
+      "triharmonic": {
+        "median": 16.090557234748637,
+        "ct_closer": 5,
+        "ties": 2,
+        "median_paired_gain": 2.811374057065546
+      },
+      "collar": {
+        "median": 17.422888889312368,
+        "ct_closer": 5,
+        "ties": 2,
+        "median_paired_gain": 3.5735009498944503
+      },
+      "ct": {
+        "median": 12.601111474742655,
+        "ct_closer": 0,
+        "ties": 8,
+        "median_paired_gain": 0.0
+      },
+      "opposite_diagonal_wins_vs_cli": 8
+    }
+  },
+  "new-relaxed": {
+    "cases": 6,
+    "with_ct": 5,
+    "inspect": 2,
+    "nodes": 369,
+    "proposed_nodes": 127,
+    "all": {
+      "cli": {
+        "median": 35.99536387692605,
+        "ct_closer": 4,
+        "ties": 0,
+        "median_paired_gain": 9.157462995881634
+      },
+      "harmonic": {
+        "median": 18.173848066993862,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": -0.2127513288117342
+      },
+      "biharmonic": {
+        "median": 16.094522452626066,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": -0.7745330774144161
+      },
+      "triharmonic": {
+        "median": 15.005374112830545,
+        "ct_closer": 1,
+        "ties": 1,
+        "median_paired_gain": -0.445298360795789
+      },
+      "collar": {
+        "median": 15.005374112830545,
+        "ct_closer": 0,
+        "ties": 2,
+        "median_paired_gain": -0.445298360795789
+      },
+      "ct": {
+        "median": 15.450672473626334,
+        "ct_closer": 0,
+        "ties": 5,
+        "median_paired_gain": 0.0
+      },
+      "opposite_diagonal_wins_vs_cli": 4
+    },
+    "screened": {
+      "cli": {
+        "median": 32.251915113397004,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": 19.26103627443994
+      },
+      "harmonic": {
+        "median": 41.7231579644762,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": 28.73227912551914
+      },
+      "biharmonic": {
+        "median": 12.925537289749723,
+        "ct_closer": 1,
+        "ties": 0,
+        "median_paired_gain": -0.06534154920734192
+      },
+      "triharmonic": {
+        "median": 12.768229658559171,
+        "ct_closer": 0,
+        "ties": 1,
+        "median_paired_gain": -0.2226491803978945
+      },
+      "collar": {
+        "median": 12.768229658559171,
+        "ct_closer": 0,
+        "ties": 1,
+        "median_paired_gain": -0.2226491803978945
+      },
+      "ct": {
+        "median": 12.990878838957066,
+        "ct_closer": 0,
+        "ties": 2,
+        "median_paired_gain": 0.0
+      },
+      "opposite_diagonal_wins_vs_cli": 2
+    }
+  },
+  "previous-strict": {
+    "cases": 3,
+    "with_ct": 3,
+    "inspect": 3,
+    "nodes": 234,
+    "proposed_nodes": 234,
+    "all": {
+      "cli": {
+        "median": 28.463958622648896,
+        "ct_closer": 3,
+        "ties": 0,
+        "median_paired_gain": 12.591351978730724
+      },
+      "harmonic": {
+        "median": 53.68915701570495,
+        "ct_closer": 3,
+        "ties": 0,
+        "median_paired_gain": 28.928080016671256
+      },
+      "biharmonic": {
+        "median": 20.902889433337187,
+        "ct_closer": 3,
+        "ties": 0,
+        "median_paired_gain": 6.946552505391171
+      },
+      "triharmonic": {
+        "median": 20.86612539020179,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": 2.3692870550681775
+      },
+      "collar": {
+        "median": 20.779833092362356,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": 2.3692870550681775
+      },
+      "ct": {
+        "median": 12.3801601217164,
+        "ct_closer": 0,
+        "ties": 3,
+        "median_paired_gain": 0.0
+      },
+      "opposite_diagonal_wins_vs_cli": 3
+    },
+    "screened": {
+      "cli": {
+        "median": 28.463958622648896,
+        "ct_closer": 3,
+        "ties": 0,
+        "median_paired_gain": 12.591351978730724
+      },
+      "harmonic": {
+        "median": 53.68915701570495,
+        "ct_closer": 3,
+        "ties": 0,
+        "median_paired_gain": 28.928080016671256
+      },
+      "biharmonic": {
+        "median": 20.902889433337187,
+        "ct_closer": 3,
+        "ties": 0,
+        "median_paired_gain": 6.946552505391171
+      },
+      "triharmonic": {
+        "median": 20.86612539020179,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": 2.3692870550681775
+      },
+      "collar": {
+        "median": 20.779833092362356,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": 2.3692870550681775
+      },
+      "ct": {
+        "median": 12.3801601217164,
+        "ct_closer": 0,
+        "ties": 3,
+        "median_paired_gain": 0.0
+      },
+      "opposite_diagonal_wins_vs_cli": 3
+    }
+  },
+  "previous-relaxed": {
+    "cases": 7,
+    "with_ct": 7,
+    "inspect": 3,
+    "nodes": 364,
+    "proposed_nodes": 113,
+    "all": {
+      "cli": {
+        "median": 37.00990898884354,
+        "ct_closer": 6,
+        "ties": 0,
+        "median_paired_gain": 11.924713732935412
+      },
+      "harmonic": {
+        "median": 47.938842561594626,
+        "ct_closer": 6,
+        "ties": 0,
+        "median_paired_gain": 17.939242740902447
+      },
+      "biharmonic": {
+        "median": 31.271786166635376,
+        "ct_closer": 5,
+        "ties": 0,
+        "median_paired_gain": 2.8779252711309304
+      },
+      "triharmonic": {
+        "median": 24.321524477458293,
+        "ct_closer": 3,
+        "ties": 1,
+        "median_paired_gain": 0.0
+      },
+      "collar": {
+        "median": 24.321524477458293,
+        "ct_closer": 2,
+        "ties": 4,
+        "median_paired_gain": 0.0
+      },
+      "ct": {
+        "median": 22.64362692038775,
+        "ct_closer": 0,
+        "ties": 7,
+        "median_paired_gain": 0.0
+      },
+      "opposite_diagonal_wins_vs_cli": 6
+    },
+    "screened": {
+      "cli": {
+        "median": 39.77073020796198,
+        "ct_closer": 3,
+        "ties": 0,
+        "median_paired_gain": 17.57704293875733
+      },
+      "harmonic": {
+        "median": 31.6654985172752,
+        "ct_closer": 3,
+        "ties": 0,
+        "median_paired_gain": 15.684641025312594
+      },
+      "biharmonic": {
+        "median": 18.858782763093537,
+        "ct_closer": 2,
+        "ties": 0,
+        "median_paired_gain": 2.8779252711309304
+      },
+      "triharmonic": {
+        "median": 15.884111502045933,
+        "ct_closer": 1,
+        "ties": 0,
+        "median_paired_gain": -0.09674598991667338
+      },
+      "collar": {
+        "median": 15.980857491962606,
+        "ct_closer": 0,
+        "ties": 3,
+        "median_paired_gain": 0.0
+      },
+      "ct": {
+        "median": 15.980857491962606,
+        "ct_closer": 0,
+        "ties": 3,
+        "median_paired_gain": 0.0
+      },
+      "opposite_diagonal_wins_vs_cli": 3
+    }
+  }
+}

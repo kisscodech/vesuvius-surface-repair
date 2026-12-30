@@ -1,0 +1,54 @@
+[
+  {
+    "source": "20250919125302",
+    "group": "PHerc0009B",
+    "requested": 145,
+    "proposed": 109,
+    "before": 51168,
+    "after": 51277,
+    "previously_unexported": [],
+    "source_vertices_moved": 0
+  },
+  {
+    "source": "20250919125605",
+    "group": "PHerc0009B",
+    "requested": 189,
+    "proposed": 189,
+    "before": 65865,
+    "after": 66054,
+    "previously_unexported": [],
+    "source_vertices_moved": 0
+  },
+  {
+    "source": "20250926165636",
+    "group": "PHerc0814",
+    "requested": 43,
+    "proposed": 43,
+    "before": 124077,
+    "after": 124120,
+    "previously_unexported": [],
+    "source_vertices_moved": 0
+  },
+  {
+    "source": "20250928235953",
+    "group": "PHerc0814",
+    "requested": 421,
+    "proposed": 421,
+    "before": 252815,
+    "after": 253237,
+    "previously_unexported": [
+      311773
+    ],
+    "source_vertices_moved": 0
+  },
+  {
+    "source": "20251001060526",
+    "group": "PHerc0814",
+    "requested": 36,
+    "proposed": 0,
+    "before": 96711,
+    "after": 96711,
+    "previously_unexported": [],
+    "source_vertices_moved": 0
+  }
+]

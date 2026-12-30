@@ -1,0 +1,149 @@
+{
+  "strict": {
+    "eligible": 64,
+    "boundary_exclusions": 0,
+    "stats": {
+      "gaps": 64,
+      "source_meshes": 16,
+      "target_meshes": 11,
+      "nodes": 1095,
+      "median_paired_gain_um": 3.4470509174421236,
+      "mean_paired_gain_um": 5.261166139332448,
+      "cli_wins": 10,
+      "collar_wins": 54,
+      "cli": {
+        "median_um": 6.841797755703699,
+        "p95_um": 19.26701720585523,
+        "collar_wins": 54,
+        "ties": 0,
+        "flipped_collar_wins": 54
+      },
+      "collar": {
+        "median_um": 2.638801835998101,
+        "p95_um": 6.5107162194791055,
+        "collar_wins": 0,
+        "ties": 64,
+        "flipped_collar_wins": 0
+      },
+      "harmonic": {
+        "median_um": 3.9630767927629327,
+        "p95_um": 10.321731398617777,
+        "collar_wins": 44,
+        "ties": 1,
+        "flipped_collar_wins": 44
+      },
+      "biharmonic": {
+        "median_um": 2.4977226410299735,
+        "p95_um": 6.007744005364508,
+        "collar_wins": 26,
+        "ties": 0,
+        "flipped_collar_wins": 27
+      },
+      "triharmonic": {
+        "median_um": 2.638801835998101,
+        "p95_um": 6.510923678964012,
+        "collar_wins": 11,
+        "ties": 40,
+        "flipped_collar_wins": 12
+      }
+    }
+  },
+  "relaxed_only": {
+    "eligible": 65,
+    "boundary_exclusions": 0,
+    "stats": {
+      "gaps": 65,
+      "source_meshes": 20,
+      "target_meshes": 22,
+      "nodes": 839,
+      "median_paired_gain_um": 2.4566500112305265,
+      "mean_paired_gain_um": 4.440570612544432,
+      "cli_wins": 11,
+      "collar_wins": 54,
+      "cli": {
+        "median_um": 8.19563769776458,
+        "p95_um": 23.76065427773572,
+        "collar_wins": 54,
+        "ties": 0,
+        "flipped_collar_wins": 53
+      },
+      "collar": {
+        "median_um": 5.126556308979211,
+        "p95_um": 12.052474271218003,
+        "collar_wins": 0,
+        "ties": 65,
+        "flipped_collar_wins": 0
+      },
+      "harmonic": {
+        "median_um": 4.7522645142677975,
+        "p95_um": 14.78579081346041,
+        "collar_wins": 38,
+        "ties": 0,
+        "flipped_collar_wins": 36
+      },
+      "biharmonic": {
+        "median_um": 4.542368809300318,
+        "p95_um": 11.749314577254244,
+        "collar_wins": 19,
+        "ties": 0,
+        "flipped_collar_wins": 20
+      },
+      "triharmonic": {
+        "median_um": 5.126556308979211,
+        "p95_um": 12.044960841899886,
+        "collar_wins": 15,
+        "ties": 46,
+        "flipped_collar_wins": 14
+      }
+    }
+  },
+  "cross_series": {
+    "eligible": 5,
+    "boundary_exclusions": 0,
+    "stats": {
+      "gaps": 5,
+      "source_meshes": 4,
+      "target_meshes": 2,
+      "nodes": 51,
+      "median_paired_gain_um": 1.1920389930581408,
+      "mean_paired_gain_um": 2.4373304239092697,
+      "cli_wins": 1,
+      "collar_wins": 4,
+      "cli": {
+        "median_um": 8.19563769776458,
+        "p95_um": 17.01570680487309,
+        "collar_wins": 4,
+        "ties": 0,
+        "flipped_collar_wins": 4
+      },
+      "collar": {
+        "median_um": 7.003598704706439,
+        "p95_um": 11.338244483061192,
+        "collar_wins": 0,
+        "ties": 5,
+        "flipped_collar_wins": 0
+      },
+      "harmonic": {
+        "median_um": 5.227165711521196,
+        "p95_um": 8.58122185587814,
+        "collar_wins": 2,
+        "ties": 0,
+        "flipped_collar_wins": 2
+      },
+      "biharmonic": {
+        "median_um": 5.978919023223094,
+        "p95_um": 10.354017209126718,
+        "collar_wins": 2,
+        "ties": 0,
+        "flipped_collar_wins": 2
+      },
+      "triharmonic": {
+        "median_um": 7.807604068555593,
+        "p95_um": 11.338244483061192,
+        "collar_wins": 1,
+        "ties": 4,
+        "flipped_collar_wins": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# PHerc0500P2 selection rule
+
+Recorded after seeing the counts of eligible pairs, before reading the interior comparisons. The primary unit is a unique missing component on one source mesh. Use strict matches with continuous target boxes. Choose the target with the most qualifying rim points under the strict test, then smaller median rim distance, then smallest target segment ID. In a separate relaxed-only group, omit any source gap that had a strict continuous match, rank by relaxed rim count and use the same tie breakers. Report any nearest point projecting to the artificial chart border and do not substitute a runner-up.
+
+Compare mean point-to-triangle distance per gap, paired wins and the median of paired differences. Show the opposite triangulation as a sensitivity check. Separately report matches across distinct series (June–July auto-grown source versus August–September numbered targets) using the same selection logic. These are correlated tracings from one volume, with no guarantee of independent review. Gap location was observed, not manually synthesized. No ink inference or human-readability claim.

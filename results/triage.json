@@ -1,0 +1,127 @@
+[
+  {
+    "component": 3,
+    "nodes": 7,
+    "Collar": "hold, direction conflict",
+    "Villa": "hold, direction conflict",
+    "slices": 21,
+    "stats": {
+      "Villa": {
+        "n": 754,
+        "degrees": 49.98917525909676,
+        "conflict_pct": 82.49336870026525
+      },
+      "Collar": {
+        "n": 742,
+        "degrees": 52.332934505130126,
+        "conflict_pct": 82.74932614555256
+      }
+    }
+  },
+  {
+    "component": 5,
+    "nodes": 8,
+    "Collar": "hold, direction conflict",
+    "Villa": "hold, direction conflict",
+    "slices": 21,
+    "stats": {
+      "Villa": {
+        "n": 1087,
+        "degrees": 59.701923073655195,
+        "conflict_pct": 95.49218031278748
+      },
+      "Collar": {
+        "n": 1082,
+        "degrees": 60.46488187947832,
+        "conflict_pct": 95.28650646950092
+      }
+    }
+  },
+  {
+    "component": 6,
+    "nodes": 4,
+    "Collar": "hold, direction conflict",
+    "Villa": "hold, direction conflict",
+    "slices": 21,
+    "stats": {
+      "Villa": {
+        "n": 495,
+        "degrees": 26.675161117711514,
+        "conflict_pct": 38.38383838383838
+      },
+      "Collar": {
+        "n": 500,
+        "degrees": 27.637368794542187,
+        "conflict_pct": 40.8
+      }
+    }
+  },
+  {
+    "component": 7,
+    "nodes": 43,
+    "Collar": "hold, direction conflict",
+    "Villa": "hold, direction conflict",
+    "slices": 19,
+    "stats": {
+      "Villa": {
+        "n": 2979,
+        "degrees": 27.71259052605263,
+        "conflict_pct": 41.15474991607922
+      },
+      "Collar": {
+        "n": 2973,
+        "degrees": 27.92795718044558,
+        "conflict_pct": 41.91052808610831
+      }
+    }
+  },
+  {
+    "component": 11,
+    "nodes": 20,
+    "Collar": "hold, direction conflict",
+    "Villa": "hold, direction conflict",
+    "slices": 21,
+    "stats": {
+      "Villa": {
+        "n": 851,
+        "degrees": 43.46065140476418,
+        "conflict_pct": 85.07638072855464
+      },
+      "Collar": {
+        "n": 866,
+        "degrees": 43.40933118776714,
+        "conflict_pct": 83.14087759815243
+      }
+    }
+  },
+  {
+    "component": 20,
+    "nodes": 5,
+    "Collar": "hold, missing CT",
+    "Villa": "hold, missing CT"
+  },
+  {
+    "component": 25,
+    "nodes": 62,
+    "Collar": "hold, missing CT",
+    "Villa": "hold, missing CT"
+  },
+  {
+    "component": 26,
+    "nodes": 11,
+    "Collar": "hold, missing CT",
+    "Villa": "hold, missing CT"
+  },
+  {
+    "component": 27,
+    "nodes": 27,
+    "Collar": "hold, missing CT",
+    "Villa": "hold, missing CT"
+  },
+  {
+    "component": 28,
+    "nodes": 7,
+    "Collar": "hold, missing CT",
+    "Villa": "hold, missing CT"
+  }
+]
